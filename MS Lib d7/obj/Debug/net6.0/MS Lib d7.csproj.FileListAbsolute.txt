@@ -1,0 +1,13 @@
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\bin\Debug\net6.0\MS Lib d7.deps.json
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\bin\Debug\net6.0\MS Lib d7.dll
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\bin\Debug\net6.0\MS Lib d7.pdb
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\Interop.Microsoft.Office.Interop.Excel.dll
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.csproj.ResolveComReference.cache
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.AssemblyInfoInputs.cache
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.AssemblyInfo.cs
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.csproj.CoreCompileInputs.cache
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.dll
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\refint\MS Lib d7.dll
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\MS Lib d7.pdb
+C:\Users\petra\source\repos\MS Lib d7\MS Lib d7\obj\Debug\net6.0\ref\MS Lib d7.dll

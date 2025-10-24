@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|c:\\users\\petra\\source\\repos\\ms lib d7\\ms lib d7\\functions\\specifiermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|solutionrelative:ms lib d7\\functions\\specifiermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|c:\\users\\petra\\source\\repos\\ms lib d7\\ms lib d7\\logger\\iloggerms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|solutionrelative:ms lib d7\\logger\\iloggerms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|c:\\users\\petra\\source\\repos\\ms lib d7\\ms lib d7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE33E2C5-64A3-46CA-BD8B-94F059CEC822}|MS Lib d7\\MS Lib d7.csproj|solutionrelative:ms lib d7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ILoggerMS.cs",
+              "DocumentMoniker": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Logger\\ILoggerMS.cs",
+              "RelativeDocumentMoniker": "MS Lib d7\\Logger\\ILoggerMS.cs",
+              "ToolTip": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Logger\\ILoggerMS.cs",
+              "RelativeToolTip": "MS Lib d7\\Logger\\ILoggerMS.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:40:24.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SpecifierManager.cs",
+              "DocumentMoniker": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Functions\\SpecifierManager.cs",
+              "RelativeDocumentMoniker": "MS Lib d7\\Functions\\SpecifierManager.cs",
+              "ToolTip": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Functions\\SpecifierManager.cs",
+              "RelativeToolTip": "MS Lib d7\\Functions\\SpecifierManager.cs",
+              "ViewState": "AQIAAIIAAAAAAAAAAADwvw0AAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:39:31.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Program.cs",
+              "RelativeDocumentMoniker": "MS Lib d7\\Program.cs",
+              "ToolTip": "C:\\Users\\petra\\source\\repos\\MS Lib d7\\MS Lib d7\\Program.cs",
+              "RelativeToolTip": "MS Lib d7\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T07:11:46.687Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
